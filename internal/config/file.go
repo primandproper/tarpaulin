@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/primandproper/primitives-go/v2/encoding"
-	platformerrors "github.com/primandproper/primitives-go/v2/errors"
+	"github.com/primandproper/primitives-go/v3/encoding"
+	platformerrors "github.com/primandproper/primitives-go/v3/errors"
 )
 
 // FileStem is the name a project's config file has, before its extension. The

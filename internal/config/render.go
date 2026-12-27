@@ -6,7 +6,7 @@ import (
 	"os"
 	"path/filepath"
 
-	platformerrors "github.com/primandproper/primitives-go/v2/errors"
+	platformerrors "github.com/primandproper/primitives-go/v3/errors"
 )
 
 // Environment pairs a named, real Config object with the path its rendered JSON

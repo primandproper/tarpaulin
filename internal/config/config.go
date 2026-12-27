@@ -33,14 +33,14 @@ import (
 
 	"github.com/primandproper/tarpaulin/internal/analysis"
 
-	platformconfig "github.com/primandproper/primitives-go/v2/config"
-	platformerrors "github.com/primandproper/primitives-go/v2/errors"
-	"github.com/primandproper/primitives-go/v2/observability"
-	"github.com/primandproper/primitives-go/v2/observability/logging"
-	loggingcfg "github.com/primandproper/primitives-go/v2/observability/logging/config"
-	metricsnoop "github.com/primandproper/primitives-go/v2/observability/metrics/noop"
-	profilingnoop "github.com/primandproper/primitives-go/v2/observability/profiling/noop"
-	tracingnoop "github.com/primandproper/primitives-go/v2/observability/tracing/noop"
+	platformconfig "github.com/primandproper/primitives-go/v3/config"
+	platformerrors "github.com/primandproper/primitives-go/v3/errors"
+	"github.com/primandproper/primitives-go/v3/observability"
+	"github.com/primandproper/primitives-go/v3/observability/logging"
+	loggingcfg "github.com/primandproper/primitives-go/v3/observability/logging/config"
+	metricsnoop "github.com/primandproper/primitives-go/v3/observability/metrics/noop"
+	profilingnoop "github.com/primandproper/primitives-go/v3/observability/profiling/noop"
+	tracingnoop "github.com/primandproper/primitives-go/v3/observability/tracing/noop"
 )
 
 // DefaultServiceName is the service name reported by the observability suite

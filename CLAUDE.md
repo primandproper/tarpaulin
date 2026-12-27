@@ -197,11 +197,11 @@ never shows up.
 This repo is built on primitives-go, and its packages are the default answer before the standard
 library or a new dependency. Two apply throughout:
 
-- **`primitives-go/v2/encoding`** turns values into bytes. Prefer it to calling `json.Marshal`
+- **`primitives-go/v3/encoding`** turns values into bytes. Prefer it to calling `json.Marshal`
   directly, so the content type stays one decision made in one place — `encoding.EncodeJSON` /
   `encoding.DecodeJSON` for a fixed wire format, `Encode`/`Decode` with a `ContentType` when it is
   configurable. It returns exactly what `json.Marshal` returns, with no trailing newline.
-- **`primitives-go/v2/errors`** constructs and wraps: `platformerrors.New`, `Wrap`, `Wrapf`, `Join`,
+- **`primitives-go/v3/errors`** constructs and wraps: `platformerrors.New`, `Wrap`, `Wrapf`, `Join`,
   and the platform sentinels (`ErrUnrecognizedInputValue` is the right one for a rejected enum or
   flag value — wrap it with the offending input). Import it as `platformerrors`, the alias
   platform-go uses for the same package; `errors.Is`, `errors.As`, and `errors.Unwrap` stay standard

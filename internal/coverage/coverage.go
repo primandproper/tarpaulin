@@ -22,7 +22,7 @@ import (
 
 	"github.com/primandproper/tarpaulin/internal/analysis"
 
-	platformerrors "github.com/primandproper/primitives-go/v2/errors"
+	platformerrors "github.com/primandproper/primitives-go/v3/errors"
 
 	"golang.org/x/tools/cover"
 )

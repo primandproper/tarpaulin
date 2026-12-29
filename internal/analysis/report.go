@@ -4,7 +4,7 @@ import (
 	"cmp"
 	"slices"
 
-	"github.com/primandproper/primitives-go/v2/encoding"
+	"github.com/primandproper/primitives-go/v3/encoding"
 )
 
 // perfectScore is the grade reported for a package with nothing to grade.

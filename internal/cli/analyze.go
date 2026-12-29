@@ -11,8 +11,8 @@ import (
 	"github.com/primandproper/tarpaulin/internal/sarif"
 	"github.com/primandproper/tarpaulin/version"
 
-	"github.com/primandproper/primitives-go/v2/encoding"
-	platformerrors "github.com/primandproper/primitives-go/v2/errors"
+	"github.com/primandproper/primitives-go/v3/encoding"
+	platformerrors "github.com/primandproper/primitives-go/v3/errors"
 
 	"github.com/spf13/cobra"
 )

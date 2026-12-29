@@ -3,9 +3,9 @@ package main
 import (
 	"github.com/primandproper/tarpaulin/internal/config"
 
-	"github.com/primandproper/primitives-go/v2/observability"
-	"github.com/primandproper/primitives-go/v2/observability/logging"
-	loggingcfg "github.com/primandproper/primitives-go/v2/observability/logging/config"
+	"github.com/primandproper/primitives-go/v3/observability"
+	"github.com/primandproper/primitives-go/v3/observability/logging"
+	loggingcfg "github.com/primandproper/primitives-go/v3/observability/logging/config"
 )
 
 // Each builder returns a fully-formed *config.Config for one environment. The
